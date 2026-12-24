@@ -613,18 +613,15 @@ svg {
 }
 
 .bonus-subsection {
-  margin-top: 28px;
-  padding-top: 24px;
-  border-top: 1.5px dashed var(--border-default);
+  margin-top: 24px;
 }
 
 .bonus-card {
   background-color: var(--bg-surface);
-  border: 1.5px solid rgba(15, 118, 110, 0.38);
-  border-left: 4px solid var(--brand-primary);
+  border: 1.5px solid var(--brand-primary);
   border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 5px 16px rgba(15, 118, 110, 0.08);
+  padding: 18px 16px;
+  box-shadow: 0 3px 10px rgba(15, 118, 110, 0.07);
 }
 
 .bonus-card__head {
@@ -633,41 +630,15 @@ svg {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 11px 16px;
-  background: linear-gradient(90deg, #F0FDFA 0%, #F8FCFC 100%);
-  border-bottom: 1px solid rgba(15, 118, 110, 0.14);
-}
-
-.bonus-card__label-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.bonus-card__gift {
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
-  background-color: var(--gold-soft);
-  border: 1px solid rgba(180, 83, 9, 0.22);
-  color: var(--gold-accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.bonus-card__gift svg {
-  width: 15px;
-  height: 15px;
+  margin-bottom: 8px;
 }
 
 .bonus-card__label {
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--banner-dark);
+  letter-spacing: 0.04em;
+  color: var(--brand-primary);
 }
 
 .bonus-card__price-wrap {
@@ -690,13 +661,8 @@ svg {
   font-size: 11.5px;
   font-weight: 800;
   letter-spacing: 0.03em;
-  padding: 3.5px 10px;
+  padding: 3px 9px;
   border-radius: 999px;
-  box-shadow: 0 2px 6px rgba(22, 163, 74, 0.22);
-}
-
-.bonus-card__body {
-  padding: 14px 16px 16px;
 }
 
 .bonus-card__title {
