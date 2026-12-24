@@ -26,7 +26,7 @@ window.R2C_MINI_PV_CONFIG = {
 
   // Espelhe EXATAMENTE o valor de parcelamento exibido no seu checkout
   // (deixe "" se quiser ocultar a linha de parcelamento)
-  PARCELAMENTO_TEXTO: "ou em 3x no cartão",
+  PARCELAMENTO_TEXTO: "ou em até 10x no cartão",
 
   // Opcional: URL de vídeo MP4/WebM direto (deixe "" se usar embed VturB/Panda/Smartplayer no index.html)
   VIDEO_SRC: "",
