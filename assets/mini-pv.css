@@ -19,7 +19,8 @@
   --alert-red: #DC2626;
   --alert-red-dark: #991B1B;
   --alert-red-icon: #B91C1C;
-  --alert-red-soft: #FEF2F2;
+  --alert-red-soft: #FEE2E2;
+  --brand-soft-strong: #CCFBF1;
   --gold-accent: #B45309;
   --gold-soft: #FEF3C7;
   --muted-icon: #64748B;
@@ -1149,7 +1150,7 @@ svg {
 }
 
 .path-card--highlight {
-  background-color: var(--brand-soft);
+  background-color: var(--brand-soft-strong);
   border: 1.5px solid var(--brand-primary);
 }
 
