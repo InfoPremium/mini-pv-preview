@@ -617,11 +617,10 @@ svg {
 }
 
 .bonus-card {
-  background-color: var(--bg-surface);
+  background-color: var(--brand-soft);
   border: 1.5px solid var(--brand-primary);
   border-radius: 16px;
   padding: 18px 16px;
-  box-shadow: 0 3px 10px rgba(15, 118, 110, 0.07);
 }
 
 .bonus-card__head {
