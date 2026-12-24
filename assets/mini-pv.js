@@ -484,11 +484,36 @@
     });
   }
 
+  /* ---------- Animação de entrada dos 2 celulares (IntersectionObserver) ---------- */
+  function initMockupEntrance() {
+    var showcase = document.getElementById("mockup-showcase");
+    if (!showcase) return;
+
+    if (typeof window.IntersectionObserver !== "function") {
+      showcase.classList.add("is-inview");
+      return;
+    }
+
+    var observer = new window.IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            showcase.classList.add("is-inview");
+            observer.disconnect();
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+    observer.observe(showcase);
+  }
+
   /* ---------- Inicialização ---------- */
   function init() {
     applyDynamicCopy();
     initCheckoutButtons();
     initVideoPlayer();
+    initMockupEntrance();
 
     var isPreview = params.get("preview") === "1";
     var wasUnlocked = safeStorageGet(UNLOCK_STORAGE_KEY) === "true";
