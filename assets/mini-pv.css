@@ -580,10 +580,12 @@ svg {
 }
 
 .fit-card--yes {
+  background-color: var(--brand-soft);
   border: 1.5px solid var(--brand-primary);
 }
 
 .fit-card--no {
+  background-color: var(--alert-red-soft);
   border: 1.5px solid var(--alert-red-dark);
 }
 
